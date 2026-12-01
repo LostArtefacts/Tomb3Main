@@ -24,6 +24,6 @@ This project is licensed under the GNU General Public License - see the
 
 ## Copyright
 
-(c) 2022 Marcin Kurczewski. All rights reserved. Original game is created by
+(c) 2022 Laura Kurczewska. All rights reserved. Original game is created by
 Core Design Ltd. in 1998. Lara Croft and Tomb Raider are trademarks of Square
 Enix Ltd.
